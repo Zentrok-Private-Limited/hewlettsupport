@@ -1,5 +1,5 @@
 ﻿<?php
-$pageTitle = 'Contact Support | Printer Assistance';
+$pageTitle = 'Contact Support';
 $pageDescription = 'Get direct help with your printer drivers, setup, and installation errors. Contact our technical team or start a live chat.';
 
 require __DIR__ . '/../includes/meta.php';
@@ -53,7 +53,7 @@ require __DIR__ . '/../includes/header.php';
             </div>
 
             <!-- Channel 2: Email Support -->
-            <div class="flex items-start space-x-4">
+            <!-- <div class="flex items-start space-x-4">
               <div class="w-11 h-11 rounded-full border border-gray-200 bg-white flex items-center justify-center text-[#3A76D2] shadow-sm shrink-0">
                 <i data-lucide="mail" class="w-5 h-5 stroke-[1.5]"></i>
               </div>
@@ -63,7 +63,7 @@ require __DIR__ . '/../includes/header.php';
                   info@printerassistance.com
                 </span>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 

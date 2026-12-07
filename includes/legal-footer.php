@@ -3,19 +3,6 @@
  * Shared Legal Disclaimer & BW Footer
  */
 ?>
-<div class="bw-disclaimer-section">
-  <section class="bw-disclaimer" aria-label="Disclaimer">
-    <h2 class="bw-disclaimer-title">Disclaimer</h2>
-    <p class="bw-disclaimer-copy">
-      Printer Assistance is an independent support provider operated by
-      Printer Service LLC. We are not affiliated with, endorsed by,
-      sponsored by, or authorized by HP, Canon, Epson, Brother, Xerox,
-      Lexmark, Dell, Ricoh, Kyocera, Samsung, or any other printer
-      manufacturer. All trademarks, logos, and brand names belong to their
-      respective owners and are used solely for identification purposes.
-    </p>
-  </section>
-</div>
 
 <footer class="bw-footer" aria-label="Printer support footer" id="contact-section">
   <div class="bw-footer-info">
@@ -41,14 +28,6 @@
         addressed efficiently.
       </p>
     </section>
-  </div>
-
-  <!-- Legal Links -->
-  <div class="bw-footer-links">
-    <a href="/PrivacyPolicy">Privacy Policy</a>
-    <a href="/RefundPolicy">Refund &amp; Return Policy</a>
-    <a href="/TermsofUse">Terms of Use</a>
-    <a href="/Disclaimer">Disclaimer</a>
   </div>
 
   <div class="bw-footer-bar">

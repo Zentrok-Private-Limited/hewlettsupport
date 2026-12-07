@@ -150,7 +150,7 @@ function dispatchRoute() {
 
     // 404 Fallback
     http_response_code(404);
-    $pageTitle = 'Page Not Found - Printer Assistance';
+    $pageTitle = 'Page Not Found';
     require __DIR__ . '/meta.php';
     ?>
     <div class="min-h-screen flex flex-col items-center justify-center bg-gray-50 px-4 text-center">
